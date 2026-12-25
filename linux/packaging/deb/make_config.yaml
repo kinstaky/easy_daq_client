@@ -1,9 +1,9 @@
 display_name: Easy DAQ Client
-package_name: eass-daq-client
+package_name: easy-daq-client
 
 maintainer:
   name: kinstaky
-  eamil: kinstaky@163.com
+  email: kinstaky@163.com
 
 priority: optional
 section: x11
