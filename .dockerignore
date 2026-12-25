@@ -1,0 +1,14 @@
+.git
+.agents
+.codex
+.aws
+.env
+.env.*
+.dart_tool
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache
+build
+dist
+dist-ubuntu20
+linux/flutter/ephemeral
